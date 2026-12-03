@@ -8,7 +8,7 @@ A custom computer-vision pipeline for classifying spectrogram-like images into *
 
 **Residual CNN · Squeeze-and-Excitation · Multi-task Learning · 5-Fold CV · Pseudo-Labeling · TTA · OOF Blending**
 
-**Final result: 5th place out of 130 participants · Leaderboard score: `0.80436`**
+**Final result: 5th place out of 146 participants · Leaderboard score: `0.80436`**
 
 </div>
 
